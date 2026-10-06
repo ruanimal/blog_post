@@ -692,3 +692,7 @@ sudo e2fsck -f -y /dev/sda1
 ```
 
 具体原因还不太清楚，不确定是 pe 的问题还是 diskgenius 的问题。
+
+### 某些应用没有窗口装饰
+某些应用没有窗口装饰，导致应用窗口不容易识别。
+为此，我专门开发了 kde 插件 [kwin-windowborder](https://github.com/ruanimal/kwin-windowborder) 来解决这个问题，针对指定应用开启窗口装饰（圆角和阴影），下载安装即可。
